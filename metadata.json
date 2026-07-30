@@ -1,0 +1,6 @@
+{
+  "name": "Histología y Citología - Guía Interactiva para Tecnología Médica",
+  "description": "Aplicación interactiva y pedagógica de estudio para Citología e Histología (Tejido Conectivo, Tejido Nervioso y Tejido Sanguíneo) para estudiantes de Tecnología Médica, con resúmenes exhaustivos, mapas conceptuales, esquemas interactivos, tarjetas de memoria y asistente pedagógico IA.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
